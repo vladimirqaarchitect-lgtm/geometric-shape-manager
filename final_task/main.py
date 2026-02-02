@@ -235,6 +235,7 @@ def main():
                 print(f"Average perimeter: {avg_perimeter:.2f}")
 
         elif option == "9":
+            # Save to JSON
             if not shapes_db:
                 print("Nothing to save. List is empty.")
             else:
@@ -248,6 +249,7 @@ def main():
                     print(f"Save error: {e}")
 
         elif option == "10":
+            # Load from JSON with replace or not option
             filename = input("Enter a file name to load: ").strip()
 
             try:
@@ -278,6 +280,7 @@ def main():
             # Finish program
             print("Goodbye!")
             break
+
         else:
             print("Invalid option.Try again.")
 
